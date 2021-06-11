@@ -3,4 +3,5 @@
 Welcome Sellers!
 
 **First step**
-Login / create account on seller page [Seller Area ayojual.com](https://seller.ayojual.com) 
+
+Please login / create seller account on [Seller Area ayojual.com](https://seller.ayojual.com) 
