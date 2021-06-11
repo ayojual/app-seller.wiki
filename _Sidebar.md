@@ -1,3 +1,2 @@
-Beranda <br>
-Instalasi <br>
-Panduan Penggunaan <br>
+Butuh Bantuan?
+Email : support@ayojual.com
